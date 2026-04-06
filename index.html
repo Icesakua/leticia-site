@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leticia Johnson – Entrepreneurial Journey | FocusHub Accra</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        
+        :root {
+            --primary: #10b981;
+        }
+        
+        * {
+            transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 150ms;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.75)), url('https://picsum.photos/id/1015/2000/1200') center/cover no-repeat;
+        }
+        
+        .section-header::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 70px;
+            height: 4px;
+            background: #10b981;
+            border-radius: 9999px;
+        }
+        
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 4px;
+            background: #10b981;
+            z-index: 50;
+        }
+    </style>
+</head>
+<body class="tail-container">
+    <!-- PROGRESS BAR -->
+    <div id="progress-bar" class="scroll-progress w-0"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="bg-white border-b sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-x-3">
+                <div class="w-9 h-9 bg-[#10b981] text-white rounded-2xl flex items-center justify-center font-bold text-2xl">F</div>
+                <div>
+                    <h1 class="text-2xl font-semibold heading-font tracking-tight">FocusHub Accra</h1>
+                    <p class="text-xs text-gray-500 -mt-0.5">by Leticia Johnson</p>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+                <a href="#journey" class="hover:text-[#10b981]">My Journey</a>
+                <a href="#problem" class="hover:text-[#10b981]">The Problem</a>
+                <a href="#solution" class="hover:text-[#10b981]">Our Solution</a>
+                <a href="#prototype" class="hover:text-[#10b981]">Prototype</a>
+                <a href="#conclusion" class="hover:text-[#10b981]">Conclusion</a>
+                <a href="#contact" class="hover:text-[#10b981]">Contact</a>
+            </div>
+
+            <a href="#contact" 
+               class="px-6 py-3 bg-[#10b981] hover:bg-emerald-600 text-white rounded-3xl flex items-center gap-x-2 text-sm font-semibold">
+                <i class="fa-solid fa-envelope"></i>
+                GET IN TOUCH
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-bg text-white min-h-screen flex items-center relative">
+        <div class="max-w-7xl mx-auto px-6 pt-20 pb-16">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-x-2 bg-white/20 backdrop-blur-md px-6 py-3 rounded-3xl text-sm mb-6 font-medium">
+                    ASPIRING ENTREPRENEUR • ENT 110
+                </div>
+                
+                <h1 class="text-6xl md:text-7xl leading-none font-semibold heading-font tracking-tighter mb-4">
+                    Leticia Johnson
+                </h1>
+                <p class="text-3xl text-emerald-200 mb-2">Aspiring Entrepreneur</p>
+                <p class="text-4xl font-light mb-8">FocusHub Accra</p>
+                
+                <p class="text-2xl text-white/90 max-w-lg">
+                    Modern Co-Working &amp; High-Speed Internet Spaces for Young Professionals in Ghana
+                </p>
+                
+                <p class="mt-6 text-xl text-white/80 max-w-md">
+                    Empowering the next generation of digital workers
+                </p>
+
+                <div class="flex flex-wrap gap-4 mt-12">
+                    <a href="#journey" 
+                       class="px-8 py-4 bg-white text-black rounded-3xl flex items-center gap-x-3 text-lg font-semibold hover:shadow-xl">
+                        EXPLORE MY JOURNEY
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                    
+                    <a href="mailto:leticiajohnson898@gmail.com"
+                       class="px-8 py-4 border-2 border-white/80 hover:border-white rounded-3xl flex items-center gap-x-3 text-lg">
+                        <i class="fa-solid fa-envelope"></i>
+                        leticiajohnson898@gmail.com
+                    </a>
+                </div>
+
+                <div class="mt-16 flex items-center gap-x-6 text-sm opacity-90">
+                    <div class="flex items-center gap-x-2">
+                        <i class="fa-solid fa-location-dot text-[#10b981]"></i>
+                        Accra, Ghana
+                    </div>
+                    <div class="h-px w-8 bg-white/40"></div>
+                    <div>18–35 • Young Professionals &amp; Digital Workers</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll prompt -->
+        <div class="absolute bottom-12 left-1/2 flex flex-col items-center text-white/80">
+            <div class="text-xs tracking-[3px] mb-2">SCROLL FOR THE FULL STORY</div>
+            <i class="fa-solid fa-chevron-down text-4xl animate-bounce"></i>
+        </div>
+    </header>
+
+    <!-- SECTION 1: MY ENTREPRENEURIAL JOURNEY -->
+    <section id="journey" class="max-w-7xl mx-auto px-6 py-20">
+        <div class="flex items-baseline gap-x-4 mb-6">
+            <span class="font-mono text-emerald-600 text-sm tracking-[2px]">SECTION 01</span>
+            <h2 class="text-4xl font-semibold heading-font section-header relative">My Entrepreneurial Journey</h2>
+        </div>
+        
+        <div class="grid md:grid-cols-12 gap-12 items-center">
+            <div class="md:col-span-7">
+                <p class="text-2xl text-gray-700 leading-tight mb-8">
+                    My name is <strong>Leticia Johnson</strong> (leticiajohnson898@gmail.com), based in Accra, Ghana. 
+                    Through the Venture Creation course, I have systematically developed a real-world business idea from problem identification to early validation.
+                </p>
+                
+                <div class="bg-emerald-50 border border-emerald-100 rounded-3xl p-8 mb-8">
+                    <h4 class="font-semibold mb-4 text-emerald-700">Key milestones so far:</h4>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-start gap-x-3"><i class="fa-solid fa-check-circle text-emerald-500 mt-1"></i> Created a SMART problem statement</li>
+                        <li class="flex items-start gap-x-3"><i class="fa-solid fa-check-circle text-emerald-500 mt-1"></i> Conducted root-cause analysis using the 5 Whys technique</li>
+                        <li class="flex items-start gap-x-3"><i class="fa-solid fa-check-circle text-emerald-500 mt-1"></i> Completed PESTLE, empathy mapping, and stakeholder analysis</li>
+                        <li class="flex items-start gap-x-3"><i class="fa-solid fa-check-circle text-emerald-500 mt-1"></i> Built user personas and validated market demand</li>
+                    </ul>
+                </div>
+                
+                <p class="text-lg text-gray-600">
+                    This journey has transformed my understanding of entrepreneurship and equipped me with practical tools to turn an idea into a viable venture.
+                </p>
+            </div>
+            
+            <!-- Portrait Image -->
+            <div class="md:col-span-5">
+                <div class="rounded-3xl overflow-hidden shadow-2xl">
+                    <img src="https://picsum.photos/id/1005/800/900" 
+                         alt="Leticia Johnson – Aspiring Entrepreneur, Accra"
+                         class="w-full h-auto">
+                    <div class="bg-white px-6 py-4 text-center text-sm font-medium text-gray-500 flex items-center justify-center gap-x-2">
+                        <i class="fa-solid fa-user-graduate"></i>
+                        Leticia Johnson • ENT 110 Learner
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: THE PROBLEM -->
+    <section id="problem" class="bg-gray-50 py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-baseline gap-x-4 mb-6">
+                <span class="font-mono text-emerald-600 text-sm tracking-[2px]">SECTION 02</span>
+                <h2 class="text-4xl font-semibold heading-font section-header relative">The Problem</h2>
+            </div>
+            
+            <div class="max-w-3xl text-xl text-gray-700 mb-12">
+                Many young professionals, freelancers, university students, and small business owners (aged 18–35) in African cities like Accra struggle to find reliable and affordable internet cafés or co-working spaces for remote work, online learning, and business activities.
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div>
+                    <p class="text-gray-600 text-lg mb-8">
+                        Current internet cafés are often overcrowded, have poor internet connection, lack comfortable working environments, and charge high prices. This makes it difficult for students, freelancers, and entrepreneurs to access the digital tools they need to succeed in today’s economy.
+                    </p>
+                    <div class="flex items-center gap-x-8 text-sm">
+                        <div class="flex-1 bg-white p-6 rounded-3xl shadow">
+                            ❌ Overcrowded<br>
+                            ❌ Unreliable Wi-Fi<br>
+                            ❌ No professional vibe
+                        </div>
+                        <div class="text-emerald-600 text-6xl">→</div>
+                        <div class="flex-1 bg-white p-6 rounded-3xl shadow text-emerald-700 font-medium">
+                            FocusHub Accra is the better way forward
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Problem Image -->
+                <div class="rounded-3xl overflow-hidden shadow-2xl">
+                    <img src="https://picsum.photos/id/201/1200/800" 
+                         alt="Traditional overcrowded internet café in Accra"
+                         class="w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: THE SOLUTION -->
+    <section id="solution" class="max-w-7xl mx-auto px-6 py-20">
+        <div class="flex items-baseline gap-x-4 mb-6">
+            <span class="font-mono text-emerald-600 text-sm tracking-[2px]">SECTION 03</span>
+            <h2 class="text-4xl font-semibold heading-font section-header relative">The Solution – FocusHub Accra</h2>
+        </div>
+        
+        <p class="text-2xl text-gray-700 max-w-2xl mb-12">
+            FocusHub Accra is a modern, premium-yet-affordable co-working space and internet café designed specifically for Ghana’s growing digital workforce.
+        </p>
+        
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-emerald-600 text-white rounded-3xl p-8 flex flex-col">
+                <h4 class="font-semibold text-lg mb-8">Key Features</h4>
+                <ul class="space-y-6 flex-1">
+                    <li class="flex gap-x-4"><i class="fa-solid fa-wifi text-2xl"></i> <div><strong>High-speed fibre internet</strong> + power backup</div></li>
+                    <li class="flex gap-x-4"><i class="fa-solid fa-chair text-2xl"></i> <div><strong>Comfortable ergonomic workstations</strong> and quiet zones</div></li>
+                    <li class="flex gap-x-4"><i class="fa-solid fa-door-open text-2xl"></i> <div><strong>Professional meeting rooms</strong> + printing/scanning</div></li>
+                    <li class="flex gap-x-4"><i class="fa-solid fa-users text-2xl"></i> <div><strong>Community networking events</strong> and refreshments</div></li>
+                    <li class="flex gap-x-4"><i class="fa-solid fa-calendar text-2xl"></i> <div><strong>Flexible day passes</strong> and affordable membership plans</div></li>
+                </ul>
+                <div class="mt-auto pt-8 text-sm opacity-90">Unlike traditional internet cafés, FocusHub is a professional productivity hub.</div>
+            </div>
+            
+            <!-- Modern Co-working Image -->
+            <div class="rounded-3xl overflow-hidden shadow-2xl">
+                <img src="https://picsum.photos/id/1005/1200/900" 
+                     alt="Modern co-working space interior at FocusHub Accra"
+                     class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: PROTOTYPE -->
+    <section id="prototype" class="bg-gray-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-baseline gap-x-4 mb-6">
+                <span class="font-mono text-emerald-400 text-sm tracking-[2px]">SECTION 04</span>
+                <h2 class="text-4xl font-semibold heading-font section-header relative text-white">Prototype Development</h2>
+            </div>
+            
+            <p class="text-xl max-w-2xl mb-12">
+                I have developed the initial concept prototype for FocusHub Accra (low-fidelity stage). This includes workspace layout wireframes, customer journey map, and key user flows.
+            </p>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Layout Wireframe -->
+                <div class="bg-white/10 rounded-3xl p-6">
+                    <img src="https://picsum.photos/id/870/800/600" 
+                         alt="FocusHub Accra Workspace Layout Wireframe"
+                         class="rounded-2xl mb-4">
+                    <div class="text-emerald-400 text-sm font-medium">Workspace Layout Wireframe</div>
+                    <p class="text-sm opacity-80">Ergonomic desks, meeting rooms &amp; quiet zones</p>
+                </div>
+                
+                <!-- Customer Journey -->
+                <div class="bg-white/10 rounded-3xl p-6">
+                    <img src="https://picsum.photos/id/201/800/600" 
+                         alt="Customer Journey Map – Booking to Work Session"
+                         class="rounded-2xl mb-4">
+                    <div class="text-emerald-400 text-sm font-medium">Customer Journey Map</div>
+                    <p class="text-sm opacity-80">From day-pass booking → arrival → productive session</p>
+                </div>
+                
+                <!-- User Flow -->
+                <div class="bg-white/10 rounded-3xl p-6">
+                    <img src="https://picsum.photos/id/1005/800/600" 
+                         alt="User Flow for Day-Pass &amp; Meeting Room Booking"
+                         class="rounded-2xl mb-4">
+                    <div class="text-emerald-400 text-sm font-medium">Key User Flows</div>
+                    <p class="text-sm opacity-80">Day-pass purchase + meeting-room booking</p>
+                </div>
+            </div>
+            
+            <p class="text-center text-sm text-gray-400 mt-10">
+                The prototype directly addresses the root causes identified and will be iterated based on user feedback to build a functional MVP.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 5: CONCLUSION -->
+    <section id="conclusion" class="max-w-7xl mx-auto px-6 py-20">
+        <div class="flex items-baseline gap-x-4 mb-6">
+            <span class="font-mono text-emerald-600 text-sm tracking-[2px]">SECTION 05</span>
+            <h2 class="text-4xl font-semibold heading-font section-header relative">Conclusion</h2>
+        </div>
+        
+        <div class="max-w-3xl text-xl leading-relaxed text-gray-700">
+            The FocusHub Accra project demonstrates a clear entrepreneurial journey: from identifying a painful local problem through structured analysis (5 Whys, PESTLE, empathy mapping) to designing a practical, market-ready solution.<br><br>
+            All external factors (government digital push, growing freelance economy, improved internet infrastructure) align perfectly for launch in Accra. This venture has the potential to boost productivity, support youth employment, and create a professional community for the next generation of African entrepreneurs.
+        </div>
+        
+        <div class="mt-16 bg-emerald-100 rounded-3xl p-10 text-center">
+            <p class="text-3xl font-light">I am excited to continue refining the prototype, gather real-user feedback, and move toward launch.</p>
+            <p class="mt-8 text-emerald-700">Ready to collaborate or provide feedback?</p>
+            <a href="mailto:leticiajohnson898@gmail.com" 
+               class="inline-flex mt-6 items-center gap-x-4 bg-white px-10 py-5 rounded-3xl text-xl font-semibold shadow-inner">
+                <i class="fa-solid fa-paper-plane"></i>
+                leticiajohnson898@gmail.com
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACT -->
+    <footer id="contact" class="bg-black text-white py-16">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="flex justify-center gap-x-8 text-4xl mb-8">
+                <a href="#" class="hover:text-emerald-400"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="hover:text-emerald-400"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="mailto:leticiajohnson898@gmail.com" class="hover:text-emerald-400"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <p class="text-2xl font-light">Thank you for visiting my ENT 110 portfolio!</p>
+            <p class="text-gray-400 mt-2">FocusHub Accra • Empowering Ghana’s digital workforce</p>
+            
+            <div class="mt-12 text-xs text-gray-500 border-t border-gray-800 pt-8">
+                © 2026 Leticia Johnson | Accra, Ghana | ENT 110 Learner Workbook Portfolio
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind + progress bar
+        function init() {
+            tailwind.config = { content: [] };
+            const bar = document.getElementById('progress-bar');
+            window.addEventListener('scroll', () => {
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const progress = (scrollTop / docHeight) * 100;
+                bar.style.width = `${progress}%`;
+            });
+        }
+        window.onload = init;
+        
+        console.log('%c✅ FocusHub Accra website ready! Copy this file as index.html and upload to GitHub Pages', 'color:#10b981; font-size:16px; font-weight:600');
+    </script>
+</body>
+</html>
